@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/paneloperativo/static/css/main.f855e6bc.css",
+    "main.js": "/paneloperativo/static/js/main.d5516a4a.js",
+    "static/js/453.c280f88e.chunk.js": "/paneloperativo/static/js/453.c280f88e.chunk.js",
+    "index.html": "/paneloperativo/index.html",
+    "main.f855e6bc.css.map": "/paneloperativo/static/css/main.f855e6bc.css.map",
+    "main.d5516a4a.js.map": "/paneloperativo/static/js/main.d5516a4a.js.map",
+    "453.c280f88e.chunk.js.map": "/paneloperativo/static/js/453.c280f88e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.d5516a4a.js"
+  ]
+}
